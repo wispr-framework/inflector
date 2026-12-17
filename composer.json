@@ -1,0 +1,8 @@
+{
+    "name": "wispr/inflector",
+    "description": "Heuristic word inflection: plural and singular, en and fr.",
+    "type": "library",
+    "license": "MIT",
+    "require": { "php": "^8.6" },
+    "autoload": { "psr-4": { "Wispr\\Inflector\\": "src/" } }
+}
